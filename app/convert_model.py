@@ -1,7 +1,6 @@
 import pandas as pd
 import json
 import gzip
-import os
 
 # --- Paths ---
 input_path = "model/analyzed_lyrics.pkl.gz"

@@ -1,6 +1,4 @@
-import numpy as np
 import time
-import re
 import os
 import json
 import gzip
